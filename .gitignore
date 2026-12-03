@@ -1,2 +1,9 @@
 .env
 note.txt
+storage/logs/*.log
+bootstrap/cache/*.php
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+.idea/
+*.log
